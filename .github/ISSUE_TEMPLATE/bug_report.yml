@@ -1,0 +1,39 @@
+name: Bug report / Segnalazione di errore
+description: Something does not work as expected / Qualcosa non funziona
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problems: do not use this form, see SECURITY.md. / Problemi di sicurezza: non usare questo modulo.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / Cosa è successo
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Come riprodurlo
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FFold version / Versione (e.g. 1.0.2)
+    validations:
+      required: true
+  - type: dropdown
+    id: ubuntu
+    attributes:
+      label: Ubuntu
+      options: ["24.04", "26.04", "Other / Altra"]
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: What did you change the icon of? / Di cosa cambiavi l'icona?
+      options: ["Folder / Cartella", "File", "Disk / Disco", "Other / Altro"]

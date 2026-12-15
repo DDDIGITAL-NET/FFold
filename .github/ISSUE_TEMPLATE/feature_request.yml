@@ -1,0 +1,14 @@
+name: Feature request / Richiesta di funzione
+description: An idea or an improvement / Un'idea o un miglioramento
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? / Cosa vorresti?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why / Perché
