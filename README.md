@@ -15,6 +15,10 @@
 
 Change the icon of folders, disks and files: drag the target, click an icon. Includes 140 original icons; you can add your own.
 
+<p align="center">
+  <img alt="FFold: pick an icon for the folder" src="assets/screenshot-ffold.png" width="760">
+</p>
+
 ## Install
 
 Needs Ubuntu 24.04 or later (GTK 4, libadwaita 1.5).

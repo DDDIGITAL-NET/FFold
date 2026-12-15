@@ -15,6 +15,10 @@
 
 Cambia l'icona di cartelle, dischi e file: trascini il bersaglio, clicchi un'icona. Include 140 icone originali; puoi aggiungere le tue.
 
+<p align="center">
+  <img alt="FFold: scegli un'icona per la cartella" src="assets/screenshot-ffold.png" width="760">
+</p>
+
 ## Installazione
 
 Serve Ubuntu 24.04 o successivo (GTK 4, libadwaita 1.5).
