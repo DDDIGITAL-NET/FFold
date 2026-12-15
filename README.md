@@ -5,6 +5,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://ko-fi.com/dddigitalnet"><img alt="Support on Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white"></a>
+</p>
+
 [Italiano](README.it.md)
 
 # FFold for Ubuntu
