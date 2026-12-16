@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-readme-1280x320-scuro.png">
-    <img alt="FFold - Folder icons for Ubuntu" src="assets/banner-readme-1280x320-chiaro.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DDDIGITAL-NET/FFold/main/assets/banner-readme-1280x320-scuro.png">
+    <img alt="FFold - Folder icons for Ubuntu" src="https://raw.githubusercontent.com/DDDIGITAL-NET/FFold/main/assets/banner-readme-1280x320-chiaro.png" width="100%">
   </picture>
 </p>
 
@@ -16,7 +16,7 @@
 Cambia l'icona di cartelle, dischi e file: trascini il bersaglio, clicchi un'icona. Include 140 icone originali; puoi aggiungere le tue.
 
 <p align="center">
-  <img alt="FFold: scegli un'icona per la cartella" src="assets/screenshot-ffold.png" width="760">
+  <img alt="FFold: scegli un'icona per la cartella" src="https://raw.githubusercontent.com/DDDIGITAL-NET/FFold/main/assets/screenshot-ffold.png" width="760">
 </p>
 
 ## Installazione
