@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-readme-1280x320-scuro.png">
-    <img alt="FFold - Folder icons for Ubuntu" src="assets/banner-readme-1280x320-chiaro.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DDDIGITAL-NET/FFold/main/assets/banner-readme-1280x320-scuro.png">
+    <img alt="FFold - Folder icons for Ubuntu" src="https://raw.githubusercontent.com/DDDIGITAL-NET/FFold/main/assets/banner-readme-1280x320-chiaro.png" width="100%">
   </picture>
 </p>
 
@@ -16,7 +16,7 @@
 Change the icon of folders, disks and files: drag the target, click an icon. Includes 140 original icons; you can add your own.
 
 <p align="center">
-  <img alt="FFold: pick an icon for the folder" src="assets/screenshot-ffold.png" width="760">
+  <img alt="FFold: pick an icon for the folder" src="https://raw.githubusercontent.com/DDDIGITAL-NET/FFold/main/assets/screenshot-ffold.png" width="760">
 </p>
 
 ## Install
